@@ -1,0 +1,12 @@
+{
+  "name": "dwizeflow-template-local",
+  "version": "1.0.0",
+  "description": "DwizeFlow clean local development server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
